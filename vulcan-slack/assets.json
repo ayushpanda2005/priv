@@ -1,0 +1,20 @@
+[
+  {
+    "company_name": "CyberDyne Systems",
+    "asset_id": "AST-9021",
+    "critical_bugs": 7,
+    "days_left": 3
+  },
+  {
+    "company_name": "Initech Corp",
+    "asset_id": "AST-4412",
+    "critical_bugs": 2,
+    "days_left": 14
+  },
+  {
+    "company_name": "Umbrella Corp",
+    "asset_id": "AST-1103",
+    "critical_bugs": 12,
+    "days_left": 1
+  }
+]
